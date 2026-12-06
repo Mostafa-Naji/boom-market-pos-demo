@@ -1,0 +1,24 @@
+*{box-sizing:border-box}body{margin:0;background:#f3f5f2;color:#172e29;font:16px Arial,sans-serif}
+header,.row,nav{display:flex;align-items:center;justify-content:space-between;gap:10px}
+header{padding:24px 6%;background:#102d27;color:white;font-size:21px;font-weight:bold}
+.logo{background:#d0fa87;color:#163b34;letter-spacing:-1px;padding:9px;border-radius:10px;margin-right:10px}
+header span{font:14px Arial;color:#d0fa87}main{display:grid;grid-template-columns:1.85fr 1fr;gap:36px;width:90%;max-width:1270px;margin:42px auto}
+small{color:#52756c;font-weight:bold;font-size:11px;letter-spacing:1.4px}
+h1{font-size:42px;letter-spacing:-1.8px;margin:7px 0 22px}h2{letter-spacing:-.8px;margin:12px 0}
+input,button,select,aside{border-radius:12px;border:1px solid #d8e0da;font:inherit;color:inherit;background:white;padding:12px}
+input{width:100%;padding:16px}button,summary,select{cursor:pointer}
+button:hover:not(:disabled),button.active{border-color:#18745d;background:#e0f3e6;color:#104839}
+button:disabled{opacity:.5;cursor:default}nav{justify-content:flex-start;flex-wrap:wrap;margin:20px 0}
+nav button,#clear{font-size:14px;padding:9px 16px;border-radius:30px}
+#grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.tile{display:grid;grid-template-columns:auto 1fr;text-align:left;gap:8px;padding:20px;min-height:145px}
+.tile b,.tile small{grid-column:span 2}.tile b{font-size:19px;letter-spacing:-.45px}
+.tile span{justify-self:end;color:#637870;font-size:12px;align-self:center}
+aside{padding:24px;align-self:start;border-radius:20px;box-shadow:0 8px 30px #1a473308;min-width:335px}
+#cart{min-height:170px;border-block:1px dashed #ccd7d3;margin:18px 0;padding:12px 0}
+.line{font-size:14px;padding:8px 0}.line b{flex:1}.line button{padding:5px 9px}.line strong{width:62px;text-align:right}
+#pay{width:100%;background:#12604f;color:white;font-weight:bold;padding:16px;margin-top:19px}
+#notice,#alt,p,details{font-size:14px;color:#536e65}#notice{min-height:20px;color:#18654c}
+#alt{text-align:right}details{padding:13px 0;border-top:1px solid #e1e9e5;margin-top:12px}
+@media(max-width:1080px){#grid{grid-template-columns:1fr 1fr}.tile{padding:14px}}
+@media(max-width:800px){main{display:block;margin-top:25px}aside{margin-top:24px;min-width:0;padding:16px}.tile span{grid-column:span 2;justify-self:start}.tile{min-height:125px}.tile b{font-size:16px}nav{gap:5px}nav button{padding:8px 10px}header{font-size:17px}header span{font-size:12px}#cart{min-height:85px}}
